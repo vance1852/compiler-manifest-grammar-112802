@@ -1,0 +1,9 @@
+dialect valley
+column lot label "供货批次" aliases "批次"
+column lot_note label "批次" optional
+column cases label "件数" type natural
+column crate label "箱号"
+header "产地" groups lot cases
+mark "-" means inherit or missing
+scope lot ends at split or supplier_change
+page continuation needs prior_header or page_local_header
